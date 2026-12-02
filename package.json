@@ -1,6 +1,6 @@
 {
   "name": "@dloizides/game-track",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pure track math for runner games: piecewise-linear knots and a bend-ahead road whose committed part never changes. Zero deps, isomorphic. First consumer Surge 2.",
   "keywords": [
     "track",
